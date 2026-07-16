@@ -1,25 +1,27 @@
-# Gölge Avı
+# Blackout
 
-**Gördün. Kayboldu. Vur.**
+**You saw it. It's gone. Take the shot.**
 
-Fizik tabanlı bir refleks/tahmin oyunu: Bir nesne (elma, muz, taş, balon, kuş...) gerçekçi fizikle ekrana fırlatılır ve onu yalnızca bir anlığına görürsünüz. Sonra karanlık çöker — ama nesne yerçekimi, hava direnci ve dönüş momentumuyla uçmaya devam eder. Hızını, açısını ve ağırlığını zihninizde canlandırın, doğru ana geldiğinde dokunun ve ateş edin.
+A physics-based reflex game: an object (apple, banana, stone, balloon, bird...) is launched across the screen under realistic physics — and you only see it for an instant. Then the lights go out, but the object keeps flying with gravity, air drag and angular momentum. Picture its speed, angle and weight in your head, then tap at the right moment to shoot.
 
-## Oynanış
+**Play it live:** https://resatkopal.github.io/blackout/
 
-- Her nesne farklı uçar: taş hızlı düşer, balon süzülür, yaprak salınır, muz döner, kuş kanat çırpar.
-- Tam isabet 100, yakın atış 80, sıyırma 50 puan — art arda isabetlerde seri çarpanı ×4'e kadar katlanır.
-- Iskalarsanız neden ıskaladığınızı görürsünüz: yörünge, gerçek konum, mesafe (cm) ve "çok erken / çok geç" analizi.
-- 3 can. İlerledikçe nesneler küçülür, hızlanır, görünme süresi kısalır ve duvarlar sekmeye başlar.
+## Gameplay
 
-## Teknik
+- Every object flies differently: stones drop fast, balloons drift, leaves flutter, bananas spin, birds flap.
+- Perfect hit = 100, close = 80, graze = 50 — consecutive hits build a combo multiplier up to ×4.
+- Miss and you'll see exactly why: the full trajectory, the object's real position, the distance in cm, and whether you fired too early or too late.
+- 3 lives. As you progress, objects get smaller and faster, the glimpse gets shorter, and walls start bouncing.
 
-- Saf HTML5 / Canvas / JavaScript — harici kütüphane veya CDN bağımlılığı yok.
-- Tüm sesler WebAudio ile sentezlenir, görsel varlık (asset) dosyası yoktur.
-- Mobil ve masaüstü uyumlu, tek parmak/tık ile oynanır.
+## Tech
 
-## Çalıştırma
+- Pure HTML5 / Canvas / JavaScript — no external libraries or CDN dependencies.
+- All sound is synthesized with WebAudio; there are no asset files.
+- Works on mobile and desktop, played with a single finger/click.
 
-Herhangi bir statik sunucuyla `index.html` açın, örneğin:
+## Run locally
+
+Serve the folder with any static server, e.g.:
 
 ```
 python3 -m http.server 8000

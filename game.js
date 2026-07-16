@@ -315,16 +315,16 @@
   }
 
   const OBJECT_TYPES = [
-    { id: 'apple',   name: 'Elma',        baseR: 30, gravityScale: 1.0,  drag: 0.08, restitution: 0.35, spin: [1, 3],   behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#ff5a5f', draw: drawApple },
-    { id: 'orange',  name: 'Portakal',    baseR: 30, gravityScale: 1.0,  drag: 0.08, restitution: 0.55, spin: [2, 4],   behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#ff9f1c', draw: drawOrange },
-    { id: 'banana',  name: 'Muz',         baseR: 27, gravityScale: 0.95, drag: 0.22, restitution: 0.3,  spin: [5, 9],   behavior: null,      launch: 'arc',   speedMult: 0.95, color: '#ffd23f', draw: drawBanana },
-    { id: 'bird',    name: 'Kuş',         baseR: 26, gravityScale: 0.55, drag: 0.35, restitution: 0.2,  spin: [0, 0],   behavior: 'flap',    launch: 'level', speedMult: 0.8,  color: '#6fb7ff', draw: drawBird },
-    { id: 'bottle',  name: 'Şişe',        baseR: 28, gravityScale: 1.05, drag: 0.15, restitution: 0.25, spin: [6, 10],  behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#46d4a0', draw: drawBottle },
-    { id: 'ball',    name: 'Top',         baseR: 30, gravityScale: 1.0,  drag: 0.05, restitution: 0.78, spin: [3, 6],   behavior: null,      launch: 'arc',   speedMult: 1.1,  color: '#ff5a7a', draw: drawBall },
-    { id: 'plane',   name: 'Kağıt Uçak',  baseR: 27, gravityScale: 0.4,  drag: 0.5,  restitution: 0.1,  spin: [0, 0],   behavior: 'glide',   launch: 'level', speedMult: 0.85, color: '#eef2ff', draw: drawPlane },
-    { id: 'stone',   name: 'Taş',         baseR: 26, gravityScale: 1.15, drag: 0.02, restitution: 0.3,  spin: [1, 2.5], behavior: null,      launch: 'arc',   speedMult: 1.3,  color: '#9aa3b2', draw: drawStone },
-    { id: 'balloon', name: 'Balon',       baseR: 30, gravityScale: -0.1, drag: 1.6,  restitution: 0.4,  spin: [0, 0],   behavior: 'float',   launch: 'drift', speedMult: 0.5,  color: '#ff6b8b', draw: drawBalloon },
-    { id: 'leaf',    name: 'Yaprak',      baseR: 26, gravityScale: 0.22, drag: 1.3,  restitution: 0.15, spin: [0, 0],   behavior: 'flutter', launch: 'drift', speedMult: 0.55, color: '#7bd88f', draw: drawLeaf }
+    { id: 'apple',   name: 'Apple',       baseR: 30, gravityScale: 1.0,  drag: 0.08, restitution: 0.35, spin: [1, 3],   behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#ff5a5f', draw: drawApple },
+    { id: 'orange',  name: 'Orange',      baseR: 30, gravityScale: 1.0,  drag: 0.08, restitution: 0.55, spin: [2, 4],   behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#ff9f1c', draw: drawOrange },
+    { id: 'banana',  name: 'Banana',      baseR: 27, gravityScale: 0.95, drag: 0.22, restitution: 0.3,  spin: [5, 9],   behavior: null,      launch: 'arc',   speedMult: 0.95, color: '#ffd23f', draw: drawBanana },
+    { id: 'bird',    name: 'Bird',        baseR: 26, gravityScale: 0.55, drag: 0.35, restitution: 0.2,  spin: [0, 0],   behavior: 'flap',    launch: 'level', speedMult: 0.8,  color: '#6fb7ff', draw: drawBird },
+    { id: 'bottle',  name: 'Bottle',      baseR: 28, gravityScale: 1.05, drag: 0.15, restitution: 0.25, spin: [6, 10],  behavior: null,      launch: 'arc',   speedMult: 1.0,  color: '#46d4a0', draw: drawBottle },
+    { id: 'ball',    name: 'Ball',        baseR: 30, gravityScale: 1.0,  drag: 0.05, restitution: 0.78, spin: [3, 6],   behavior: null,      launch: 'arc',   speedMult: 1.1,  color: '#ff5a7a', draw: drawBall },
+    { id: 'plane',   name: 'Paper Plane', baseR: 27, gravityScale: 0.4,  drag: 0.5,  restitution: 0.1,  spin: [0, 0],   behavior: 'glide',   launch: 'level', speedMult: 0.85, color: '#eef2ff', draw: drawPlane },
+    { id: 'stone',   name: 'Stone',       baseR: 26, gravityScale: 1.15, drag: 0.02, restitution: 0.3,  spin: [1, 2.5], behavior: null,      launch: 'arc',   speedMult: 1.3,  color: '#9aa3b2', draw: drawStone },
+    { id: 'balloon', name: 'Balloon',     baseR: 30, gravityScale: -0.1, drag: 1.6,  restitution: 0.4,  spin: [0, 0],   behavior: 'float',   launch: 'drift', speedMult: 0.5,  color: '#ff6b8b', draw: drawBalloon },
+    { id: 'leaf',    name: 'Leaf',        baseR: 26, gravityScale: 0.22, drag: 1.3,  restitution: 0.15, spin: [0, 0],   behavior: 'flutter', launch: 'drift', speedMult: 0.55, color: '#7bd88f', draw: drawLeaf }
   ];
 
   // =========================================================================
@@ -355,7 +355,7 @@
   const G_BASE = 1350;
   const DARK_MAX = 3.4;
   const LIVES_START = 3;
-  const STORAGE_KEY = 'golge-avi-best';
+  const STORAGE_KEY = 'blackout-best';
 
   const canvas = document.getElementById('game');
   const ctx = canvas.getContext('2d');
@@ -481,8 +481,8 @@
     game.state = 'preview';
     audio.launch();
 
-    if (game.round === 1) addFlash('İZLE...', 0.9, '#8a92b5');
-    if (game.round === 6 && d.wallsOn) addFlash('DUVARLAR AKTİF — SEKMELERE DİKKAT!', 1.6, '#ffcf5c');
+    if (game.round === 1) addFlash('WATCH...', 0.9, '#8a92b5');
+    if (game.round === 6 && d.wallsOn) addFlash('WALLS ACTIVE — WATCH FOR BOUNCES!', 1.6, '#ffcf5c');
   }
 
   // ---------- PhysicsController ----------
@@ -590,7 +590,7 @@
       game.shake = tier === 'perfect' ? 16 : 11;
       if (tier === 'perfect') audio.perfect(game.combo); else audio.hit(game.combo);
       addPopup(px, py, '+' + gained, o.type.color);
-      if (game.combo >= 2) addPopup(px, py - 34 * unit, 'SERİ ×' + mult.toFixed(1).replace('.0', ''), '#ffcf5c');
+      if (game.combo >= 2) addPopup(px, py - 34 * unit, 'COMBO ×' + mult.toFixed(1).replace('.0', ''), '#ffcf5c');
       o.alive = false;
     } else {
       game.combo = 0;
@@ -654,10 +654,10 @@
 
   function updateHUD() {
     dom.score.textContent = String(game.score);
-    dom.round.textContent = 'TUR ' + game.round;
+    dom.round.textContent = 'ROUND ' + game.round;
     if (game.combo >= 2) {
       const mult = Math.min(1 + (game.combo - 1) * 0.5, 4);
-      dom.combo.textContent = 'SERİ ×' + mult.toFixed(1).replace('.0', '');
+      dom.combo.textContent = 'COMBO ×' + mult.toFixed(1).replace('.0', '');
     } else {
       dom.combo.textContent = '';
     }
@@ -726,7 +726,7 @@
     dom.over.classList.add('hidden');
     dom.hud.classList.add('hidden');
     const best = getBest();
-    dom.menuBest.innerHTML = best > 0 ? 'Rekorun: <strong>' + best + '</strong>' : '';
+    dom.menuBest.innerHTML = best > 0 ? 'Your best: <strong>' + best + '</strong>' : '';
     dom.menu.classList.remove('hidden');
   }
 
@@ -772,7 +772,7 @@
         game.darkT = 0;
         game.lastHeartbeat = 0;
         audio.darkness();
-        if (game.round <= 2) addFlash('ŞİMDİ! NEREDE OLDUĞUNU HİSSET VE VUR!', 1.2, '#ffcf5c');
+        if (game.round <= 2) addFlash('NOW! FEEL WHERE IT IS AND SHOOT!', 1.2, '#ffcf5c');
       }
     } else if (game.state === 'dark') {
       game.darkT += dt;
@@ -1044,30 +1044,30 @@
   function drawRevealText(r) {
     let head = '', sub = '', color = '#f3f5fd';
     if (r.kind === 'hit') {
-      if (r.tier === 'perfect') { head = 'TAM İSABET!'; color = '#ffcf5c'; }
-      else if (r.tier === 'good') { head = 'İYİ ATIŞ!'; color = '#59e0a8'; }
-      else { head = 'SIYIRDI!'; color = '#59e0a8'; }
-      sub = r.base + ' puan × ' + r.mult.toFixed(1).replace('.0', '') + ' seri = +' + r.gained;
+      if (r.tier === 'perfect') { head = 'PERFECT HIT!'; color = '#ffcf5c'; }
+      else if (r.tier === 'good') { head = 'NICE SHOT!'; color = '#59e0a8'; }
+      else { head = 'GRAZED IT!'; color = '#59e0a8'; }
+      sub = r.base + ' pts × ' + r.mult.toFixed(1).replace('.0', '') + ' combo = +' + r.gained;
     } else if (r.kind === 'miss') {
       const cm = (r.dist * 0.1 / unit).toFixed(1);
       color = '#ff5a7a';
       if (Math.abs(r.along) > r.perp * 1.3) {
-        head = r.along > 0 ? 'ÇOK ERKENDİ!' : 'ÇOK GEÇTİ!';
+        head = r.along > 0 ? 'TOO EARLY!' : 'TOO LATE!';
         sub = r.along > 0
-          ? 'Nesne daha oraya varmamıştı — ' + cm + ' cm önden attın.'
-          : 'Nesne çoktan geçmişti — ' + cm + ' cm geriden kaldın.';
+          ? "It hadn't reached that spot yet — you fired " + cm + ' cm ahead.'
+          : 'It had already passed — you were ' + cm + ' cm behind.';
       } else {
-        head = cm + ' CM FARKLA KAÇTI!';
-        sub = 'Yörüngeye bak — bir dahakine hissedeceksin.';
+        head = 'MISSED BY ' + cm + ' CM!';
+        sub = "Study the trail — you'll feel it next time.";
       }
     } else if (r.kind === 'timeout') {
-      head = 'SÜRE DOLDU!';
+      head = "TIME'S UP!";
       color = '#ff5a7a';
-      sub = 'Hiç ateş etmedin — karanlıkta fazla bekleme.';
+      sub = "You never fired — don't wait too long in the dark.";
     } else {
-      head = 'KAÇTI!';
+      head = 'IT ESCAPED!';
       color = '#ff5a7a';
-      sub = 'Nesne ekranı terk etti. Daha erken vurmalısın.';
+      sub = 'It left the screen. Shoot sooner next time.';
     }
 
     const a = clamp(r.timer * 5, 0, 1);
@@ -1114,7 +1114,7 @@
     if (game.state === 'dark') {
       shootAt(p.x, p.y);
     } else if (game.state === 'preview') {
-      addFlash('BEKLE — KARANLIK ÇÖKSÜN!', 0.7, '#8a92b5');
+      addFlash('WAIT FOR THE BLACKOUT!', 0.7, '#8a92b5');
     }
   });
 
@@ -1136,7 +1136,7 @@
   dom.sound.addEventListener('click', () => {
     audio.unlock();
     audio.enabled = !audio.enabled;
-    dom.sound.textContent = audio.enabled ? 'SES AÇIK' : 'SES KAPALI';
+    dom.sound.textContent = audio.enabled ? 'SOUND ON' : 'SOUND OFF';
     if (audio.ctx) {
       if (audio.enabled) audio.ctx.resume(); else audio.ctx.suspend();
     }
