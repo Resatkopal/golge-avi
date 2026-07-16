@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Gölge Avı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="hud-block">
+    <span class="hud-label">SKOR</span>
+    <span class="hud-value" id="hud-score">0</span>
+  </div>
+  <div class="hud-block center">
+    <span class="hud-combo" id="hud-combo"></span>
+    <span class="hud-round" id="hud-round">TUR 1</span>
+  </div>
+  <div class="hud-block right">
+    <div class="lives" id="hud-lives"></div>
+    <button id="btn-sound" class="sound-toggle">SES AÇIK</button>
+  </div>
+</div>
+
+<div id="screen-menu" class="overlay">
+  <div class="panel">
+    <h1>Gölge Avı</h1>
+    <p class="tagline">Gördün. Kayboldu. Vur.</p>
+    <div class="howto">
+      <p>Bir nesne ekrana fırlatılır — onu yalnızca <strong>bir anlığına</strong> görürsün. Sonra karanlık çöker ama nesne fizik kurallarıyla uçmaya devam eder.</p>
+      <ul>
+        <li>Hızını, açısını ve ağırlığını aklında canlandır.</li>
+        <li>Doğru ana geldiğinde ekrana dokun ve ateş et.</li>
+        <li>Her nesne farklı uçar: taş hızlı düşer, balon süzülür, muz döner...</li>
+      </ul>
+    </div>
+    <div class="best-line" id="menu-best"></div>
+    <button class="btn btn-primary" id="btn-start">AVI BAŞLAT</button>
+  </div>
+</div>
+
+<div id="screen-over" class="overlay hidden">
+  <div class="panel">
+    <h1 id="over-title">Av Bitti</h1>
+    <div class="over-stats">
+      <div class="stat"><span class="stat-value" id="over-score">0</span><span class="stat-label">Skor</span></div>
+      <div class="stat"><span class="stat-value" id="over-round">0</span><span class="stat-label">Tur</span></div>
+      <div class="stat"><span class="stat-value" id="over-combo">0</span><span class="stat-label">En İyi Seri</span></div>
+      <div class="stat"><span class="stat-value" id="over-acc">0%</span><span class="stat-label">İsabet</span></div>
+    </div>
+    <p class="new-best hidden" id="over-best-badge">YENİ REKOR!</p>
+    <div class="over-actions">
+      <button class="btn btn-primary" id="btn-retry">TEKRAR AVLAN</button>
+      <button class="btn btn-ghost" id="btn-menu">Ana Menü</button>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
